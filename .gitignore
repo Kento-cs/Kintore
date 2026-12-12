@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# このPC用の起動設定（Claude のプレビュー用）
+.claude/
